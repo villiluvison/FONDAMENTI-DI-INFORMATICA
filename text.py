@@ -34,26 +34,31 @@ Ritorno al menu principale, salvo scelta di uscita
 Se la scelta non è compresa tra 1 e 5, il programma deve visualizzare: Scelta non valida. Riprovare.
 """
 
-print("-------------------------\n\
- SISTEMA SPESE PERSONALI\n\
--------------------------\n\
-1. Gestione Categorie\n\
-2. Inserisci Spesa\n\
-3. Definisci Budget Mensile\n\
-4. Visualizza Report\n\
-5. Esci\n\
--------------")
-scelta = input("Inserisci la tua scelta: ")
+in_esecuzione = True
 
-if scelta == "1":
-    print("Gestione Categorie")
-elif scelta == "2":
-    print("Inserisci Spesa")
-elif scelta == "3":
-    print("Definisci Budget Mensile")
-elif scelta == "4":
-    print("Visualizza Report")
-elif scelta == "5":
-    print("Esci")
-else:
-    print("Scelta non valida. Riprovare.")
+while(in_esecuzione):
+    print("-------------------------")
+    print("SISTEMA SPESE PERSONALI")
+    print("-------------------------")
+    print("1. Gestione Categorie")
+    print("2. Inserisci Spesa")
+    print("3. Definisci Budget Mensile")
+    print("4. Visualizza Report")
+    print("5. Esci")
+    print("-------------")
+    scelta = input("Inserisci la tua scelta: ")
+
+    if scelta == "1":
+        print("Gestione Categorie")
+    elif scelta == "2":
+        print("Inserisci Spesa")
+    elif scelta == "3":
+        print("Definisci Budget Mensile")
+    elif scelta == "4":
+        print("Visualizza Report")
+    elif scelta == "5":
+        in_esecuzione = False
+    else:
+        print("Scelta non valida. Riprovare.")
+    
+    print("\n\n")
